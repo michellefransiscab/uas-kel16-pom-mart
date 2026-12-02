@@ -1,0 +1,89 @@
+.root-pane {
+    -fx-background-color: #f4f6fa;
+    -fx-font-family: "Segoe UI", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---- Sidebar ---- */
+.sidebar { -fx-background-color: #1f2a44; }
+.brand-title { -fx-text-fill: white; -fx-font-size: 24px; -fx-font-weight: bold; }
+.brand-subtitle { -fx-text-fill: #9fb3d9; -fx-font-size: 12px; }
+.nav-section { -fx-text-fill: #7d8db3; -fx-font-size: 11px; -fx-font-weight: bold; -fx-padding: 10 0 2 4; }
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #dbe4f7;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 9 12 9 12;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+.nav-button:hover { -fx-background-color: #2e3d63; }
+.nav-active, .nav-active:hover { -fx-background-color: #e63946; -fx-text-fill: white; -fx-font-weight: bold; }
+.nav-exit {
+    -fx-background-color: #34406a; -fx-text-fill: white;
+    -fx-background-radius: 8; -fx-padding: 9 12 9 12; -fx-cursor: hand;
+}
+.nav-exit:hover { -fx-background-color: #4a5a8e; }
+
+/* ---- Konten ---- */
+.content-pane { -fx-background-color: #f4f6fa; }
+.page-title { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #1f2a44; }
+.section-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1f2a44; }
+.form-card {
+    -fx-background-color: white;
+    -fx-background-radius: 10;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+}
+.form-label { -fx-text-fill: #4a5568; -fx-font-weight: bold; }
+
+/* ---- Input ---- */
+.text-field, .combo-box, .spinner, .date-picker {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cbd5e0;
+    -fx-background-color: white;
+}
+.text-field:focused, .combo-box:focused { -fx-border-color: #e63946; }
+
+/* ---- Tombol ---- */
+.custom-button {
+    -fx-background-color: #1f2a44; -fx-text-fill: white;
+    -fx-background-radius: 6; -fx-padding: 7 16 7 16; -fx-cursor: hand;
+}
+.custom-button:hover { -fx-background-color: #2e3d63; }
+.primary-button {
+    -fx-background-color: #e63946; -fx-text-fill: white; -fx-font-weight: bold;
+    -fx-background-radius: 6; -fx-padding: 9 18 9 18; -fx-cursor: hand;
+}
+.primary-button:hover { -fx-background-color: #c82f3b; }
+.danger-button {
+    -fx-background-color: #b83232; -fx-text-fill: white;
+    -fx-background-radius: 6; -fx-padding: 7 16 7 16; -fx-cursor: hand;
+}
+.danger-button:hover { -fx-background-color: #962626; }
+.neutral-button {
+    -fx-background-color: #e2e8f0; -fx-text-fill: #1f2a44;
+    -fx-background-radius: 6; -fx-padding: 7 16 7 16; -fx-cursor: hand;
+}
+.neutral-button:hover { -fx-background-color: #cbd5e0; }
+
+/* ---- Tabel ---- */
+.table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+.table-view .column-header-background { -fx-background-color: #1f2a44; -fx-background-radius: 8 8 0 0; }
+.table-view .column-header, .table-view .filler { -fx-background-color: #1f2a44; -fx-size: 36px; }
+.table-view .column-header .label { -fx-text-fill: white; -fx-font-weight: bold; }
+.table-row-cell:selected { -fx-background-color: #fde2e4; }
+.table-row-cell:selected .text { -fx-fill: #1f2a44; }
+
+/* ---- Ringkasan pembayaran ---- */
+.summary-label { -fx-text-fill: #4a5568; }
+.summary-value { -fx-text-fill: #1f2a44; -fx-font-weight: bold; }
+.total-label { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #1f2a44; }
+.total-value { -fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #e63946; }
+.status-label { -fx-text-fill: #718096; -fx-font-size: 12px; }
